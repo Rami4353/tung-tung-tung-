@@ -1,0 +1,90 @@
+[
+  {
+    "id": "2048",
+    "title": "2048",
+    "url": "https://play2048.co/",
+    "thumbnail": "https://images.unsplash.com/photo-1614064641938-3bbee52942c7?w=800&auto=format&fit=crop&q=60",
+    "description": "Join the numbers and get to the 2048 tile!",
+    "category": "Puzzle"
+  },
+  {
+    "id": "hextris",
+    "title": "Hextris",
+    "url": "https://hextris.io/",
+    "thumbnail": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=800&auto=format&fit=crop&q=60",
+    "description": "Fast-paced hexagonal puzzle game.",
+    "category": "Arcade"
+  },
+  {
+    "id": "little-alchemy",
+    "title": "Little Alchemy",
+    "url": "https://littlealchemy.com/",
+    "thumbnail": "https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=800&auto=format&fit=crop&q=60",
+    "description": "Combine elements to create the world.",
+    "category": "Logic"
+  },
+  {
+    "id": "tower-game",
+    "title": "Tower Building",
+    "url": "https://www.google.com/logos/2010/pacman10-i.html",
+    "thumbnail": "https://images.unsplash.com/photo-1580234811497-9df7fd2f357e?w=800&auto=format&fit=crop&q=60",
+    "description": "Classic Pacman (Google Doodle version).",
+    "category": "Classic"
+  },
+  {
+    "id": "paper-io",
+    "title": "Paper.io 2",
+    "url": "https://paper-io.com/",
+    "thumbnail": "https://images.unsplash.com/photo-1611996575749-79a3a250f948?w=800&auto=format&fit=crop&q=60",
+    "description": "Capture as much territory as possible.",
+    "category": "Multiplayer"
+  },
+  {
+    "id": "pixel-shooter",
+    "title": "Pixel Shooter",
+    "url": "https://v6p9d9t4.ssl.hwcdn.net/html/1454641/index.html",
+    "thumbnail": "https://images.unsplash.com/photo-1552820728-8b83bb6b773f?w=800&auto=format&fit=crop&q=60",
+    "description": "Retro-style pixel combat.",
+    "category": "Shooter"
+  },
+  {
+    "id": "slope",
+    "title": "Slope",
+    "url": "https://kdata1.com/2020/05/slope/",
+    "thumbnail": "https://images.unsplash.com/photo-1511512578047-dfb367046420?w=800&auto=format&fit=crop&q=60",
+    "description": "Drive a ball down a steep slope in this fast-paced game.",
+    "category": "Arcade"
+  },
+  {
+    "id": "hole-io",
+    "title": "Hole.io",
+    "url": "https://hole-io.com/",
+    "thumbnail": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=800&auto=format&fit=crop&q=60",
+    "description": "Consume everything in the city as a black hole.",
+    "category": "Arcade"
+  },
+  {
+    "id": "venge-io",
+    "title": "Venge.io",
+    "url": "https://venge.io/",
+    "thumbnail": "https://images.unsplash.com/photo-1542751371-adc38448a05e?w=800&auto=format&fit=crop&q=60",
+    "description": "Fast-paced objective-based hero shooter.",
+    "category": "Shooter"
+  },
+  {
+    "id": "deadshot-io",
+    "title": "Deadshot.io",
+    "url": "https://deadshot.io/",
+    "thumbnail": "https://images.unsplash.com/photo-1624138784614-87fd1b6528f8?w=800&auto=format&fit=crop&q=60",
+    "description": "Intense multiplayer first-person shooter.",
+    "category": "Shooter"
+  },
+  {
+    "id": "shell-shockers",
+    "title": "Shell Shockers",
+    "url": "https://shellshock.io/",
+    "thumbnail": "https://images.unsplash.com/photo-1590494165264-1ebe3602eb80?w=800&auto=format&fit=crop&q=60",
+    "description": "The world's most popular egg-based shooter!",
+    "category": "Shooter"
+  }
+]
